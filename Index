@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Private Contract Portal</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0a0a0a;
+        color: #ffffff;
+    }
+
+    header {
+        padding: 20px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #333;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+    }
+
+    .hero {
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        max-width: 600px;
+        line-height: 1.6;
+    }
+
+    .button {
+        margin-top: 30px;
+        padding: 15px 35px;
+        background: #b08d57;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 80px 50px;
+        text-align: center;
+    }
+
+    .contract-box {
+        background: #111;
+        padding: 30px;
+        max-width: 700px;
+        margin: auto;
+        border: 1px solid #333;
+        border-radius: 8px;
+    }
+
+    footer {
+        padding: 20px;
+        text-align: center;
+        border-top: 1px solid #333;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h2>Private Contract Portal</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Contracts</a>
+        <a href="#">Payments</a>
+        <a href="#">Terms</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Exclusive Financial Contract Experience</h1>
+    <p>
+        A private, secure, and consensual portal for tribute arrangements,
+        contract agreements, and client account management.
+    </p>
+    <a href="#" class="button">Apply for Contract</a>
+</section>
+
+<section class="section">
+    <div class="contract-box">
+        <h2>Contract Terms</h2>
+        <p>
+            All agreements are entered into voluntarily between consenting adults.
+            Terms include payment schedules, duration, obligations, and privacy clauses.
+        </p>
+    </div>
+</section>
+
+<footer>
+    18+ Only | Privacy Protected | Terms Apply
+</footer>
+
+</body>
+</html>
